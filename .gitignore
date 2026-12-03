@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build and render output (rebuilt from source with one command)
+dist/
+coverage/
+*.tsbuildinfo
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Personal Claude Code settings for this machine
+.claude/settings.local.json
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/

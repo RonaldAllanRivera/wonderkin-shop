@@ -1,0 +1,12 @@
+{
+  "enabledPlugins": {
+    "shopify-ai-toolkit@claude-plugins-official": true,
+    "liquid-skills@claude-plugins-official": true,
+    "liquid-lsp@claude-plugins-official": true
+  },
+  "env": {
+    "OPT_OUT_INSTRUMENTATION": "true",
+    "DO_NOT_TRACK": "1",
+    "SHOPIFY_CLI_NO_ANALYTICS": "1"
+  }
+}
